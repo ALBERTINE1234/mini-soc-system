@@ -22,3 +22,4 @@ Iyi system izakira logs, igenzure amakuru, imenye threats, kandi igaragaze kuri 
 - `GET /api/logs-viewset/<id>/` – Retrieve one log
 - `PUT /api/logs-viewset/<id>/` – Update log
 - `DELETE /api/logs-viewset/<id>/` – Delete log
+# Analyzer and Detector logic is implemented here
