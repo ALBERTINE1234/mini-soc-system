@@ -1,0 +1,15 @@
+# Ignore virtual environment
+mini-soc-env/
+
+# Python bytecode
+__pycache__/
+*.py[cod]
+
+# Django migrations (optional)
+*/migrations/
+
+# VSCode settings (optional)
+.vscode/
+
+# System files
+.DS_Store
